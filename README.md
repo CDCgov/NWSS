@@ -2,6 +2,10 @@
 
 Organization: CDC/NCEZID/DIDRI/RRRSB
 
+Contact Email: ncezid_shareit@cdc.gov
+
+Keywords: surveillance
+
 This is the data repository for the [National Wastewater Surveillance System (NWSS)](https://www.cdc.gov/nwss). The intended purpose of this repository is to facilitate code sharing between jurisdictions, CDC, and the public.
 
 Jurisdiction-contributed projects are contained within the `jurisdiction-scripts` directory and are created and maintained by the respective jurisdictions. 
